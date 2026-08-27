@@ -1,0 +1,82 @@
+data/covid19
+data/earthquake
+data/starcraft
+data/starcraft_meta
+data/citibike
+data/synthetic
+data/hawkes_independent
+data/neural_stpp_repo
+*_smoke
+smoke_*
+smoke
+external
+.cache/
+__pycache__
+smoke.*
+*_smoke_*
+*_smoke*.*
+
+outputs/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.ilg
+*.ind
+*.idx
+*.ist
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.glsdefs
+*.lol
+*.abs
+*.bbl
+
+# latexmk
+*.latexmain
+
+# Build directories
+build/
+_build/
+out/
+tmp/
+*.dvi
+*.ps
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python / scripts, if you generate tables or figures
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated figures/tables, optional
+# Uncomment if these are reproducible from scripts
+# figures/generated/
+# tables/generated/

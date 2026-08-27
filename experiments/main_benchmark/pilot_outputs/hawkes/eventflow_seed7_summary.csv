@@ -1,0 +1,2 @@
+dataset,model,seed,histories,observed_mean,predicted_mean,conditional_count_mae,count_wasserstein
+hawkes,eventflow,7,32,6.700439453125,6.904541015625,0.34130859375,0.5899658203125

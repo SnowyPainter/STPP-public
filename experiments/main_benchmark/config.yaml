@@ -1,0 +1,53 @@
+device: cuda
+seeds: [7, 17, 37]
+models: [eventflow, boundary_activity_tilt]
+
+eventflow:
+  batch_size: 64
+  max_steps: 8000
+  validate_every: 500
+  patience: 6
+  min_delta: 0.0001
+  learning_rate: 0.001
+  d_model: 256
+  d_ff: 1024
+  layers: 4
+  heads: 8
+  dropout: 0.1
+
+hawkes:
+  rate: 8.0
+  alpha: 1.2
+  beta: 2.0
+  horizon: 1.0
+  cutoff: 0.5
+  train_sequences: 35000
+  validation_sequences: 2048
+  test_histories: 48
+  true_samples_per_history: 1024
+  model_samples_per_history: 512
+
+datasets:
+  earthquake:
+    decision: aftershock_alert
+    source: parquet_magnitude
+    path: data/earthquake/processed/events.parquet
+    minimum_magnitude: 5.0
+    horizon: 30.0
+    cutoff: 15.0
+  citibike:
+    decision: capacity
+    source: pickle
+    path: data/citibike/raw
+    horizon: 24.0
+    cutoff: 12.0
+
+evaluation:
+  model_samples: 128
+  history_batch: 1
+  activity_bins: 5
+  exceedance_quantiles: [0.75, 0.90, 0.95]
+  alert_fractions: [0.10, 0.20, 0.30, 0.50]
+  underage_costs: [1.0, 2.0, 5.0]
+
+output_dir: experiments/main_benchmark/outputs

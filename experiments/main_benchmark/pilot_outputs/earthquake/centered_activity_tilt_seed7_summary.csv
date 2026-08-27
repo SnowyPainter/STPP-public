@@ -1,0 +1,2 @@
+dataset,model,seed,cases,observed_mean,predicted_mean,activity_bin_slope,activity_bin_intercept,count_mae,training_seed,training_steps,training_best_validation_loss,training_n_max
+earthquake,centered_activity_tilt,7,48,3.8333333333333335,4.114583333333333,0.36846447905784024,2.8250164723620492,2.0989583333333335,7,2000,0.059084419161081314,50

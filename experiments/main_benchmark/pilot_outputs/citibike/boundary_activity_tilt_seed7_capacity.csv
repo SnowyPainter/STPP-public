@@ -1,0 +1,4 @@
+dataset,decision,model,seed,underage_cost,overage_cost,target_quantile,mean_capacity,mean_loss,shortage_rate,excess_rate
+citibike,capacity,boundary_activity_tilt,7,1.0,1.0,0.5,60.603125,9.746875,0.409375,0.559375
+citibike,capacity,boundary_activity_tilt,7,2.0,1.0,0.6666666666666666,65.94375,13.646875,0.290625,0.690625
+citibike,capacity,boundary_activity_tilt,7,5.0,1.0,0.8333333333333334,72.515625,18.821875,0.134375,0.840625

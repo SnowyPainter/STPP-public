@@ -1,0 +1,44 @@
+device: cuda
+seeds: [7, 17, 37]
+datasets:
+  earthquake:
+    decision: aftershock_alert
+    source: parquet_magnitude
+    path: data/earthquake/processed/events.parquet
+    minimum_magnitude: 5.0
+    horizon: 30.0
+    cutoff: 15.0
+    max_queries: 64
+  citibike:
+    decision: capacity
+    source: pickle
+    path: data/citibike/raw
+    horizon: 24.0
+    cutoff: 12.0
+    max_queries: 112
+  starcraft:
+    decision: diagnostic_only
+    source: parquet_fixed_event_type
+    path: data/starcraft/processed/events.parquet
+    event_type: unit:UnitInit
+    horizon: 600.0
+    cutoff: 300.0
+    max_queries: 256
+evaluation:
+  model_samples: 128
+  activity_bins: 5
+  exceedance_quantiles: [0.75, 0.90, 0.95]
+  alert_fractions: [0.10, 0.20, 0.30, 0.50]
+  underage_costs: [1.0, 2.0, 5.0]
+detpp:
+  batch_size: 16
+  max_steps: 600
+  validate_every: 100
+  patience: 5
+  min_delta: 0.0001
+  learning_rate: 0.001
+  hidden_dim: 64
+  query_dim: 64
+  # One sampled forecast origin per sequence (the official speed/quality knob).
+  loss_subset: 0.01
+output_dir: experiments/model_family_extension/outputs

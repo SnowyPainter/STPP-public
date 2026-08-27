@@ -1,0 +1,5 @@
+dataset,model,seed,activity_bin,cases,recent_count_mean,observed_mean,predicted_mean
+earthquake,centered_activity_tilt,7,0,21,0.6190476190476191,3.3333333333333335,3.8177083333333335
+earthquake,centered_activity_tilt,7,1,16,2.0,3.4375,3.89453125
+earthquake,centered_activity_tilt,7,2,5,3.0,3.0,4.325
+earthquake,centered_activity_tilt,7,3,6,7.166666666666667,7.333333333333333,5.565104166666667

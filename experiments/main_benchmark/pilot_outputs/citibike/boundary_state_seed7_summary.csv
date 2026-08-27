@@ -1,0 +1,2 @@
+dataset,model,seed,cases,observed_mean,predicted_mean,activity_bin_slope,activity_bin_intercept,count_mae,training_seed,training_steps,training_best_validation_loss,training_n_max
+citibike,boundary_state,7,320,59.58125,58.630224609375,-0.23035048476167674,71.61045313326579,10.200341796875,7,2250,0.05168067142367363,103

@@ -1,0 +1,62 @@
+device: cuda
+seeds: [7, 17, 37]
+datasets:
+  earthquake:
+    decision: aftershock_alert
+    source: parquet_magnitude
+    path: data/earthquake/processed/events.parquet
+    minimum_magnitude: 5.0
+    horizon: 30.0
+    cutoff: 15.0
+  citibike:
+    decision: capacity
+    source: pickle
+    path: data/citibike/raw
+    horizon: 24.0
+    cutoff: 12.0
+  starcraft:
+    decision: diagnostic_only
+    source: parquet_fixed_event_type
+    path: data/starcraft/processed/events.parquet
+    event_type: unit:UnitInit
+    horizon: 600.0
+    cutoff: 300.0
+    training:
+      max_steps: 1000
+      validate_every: 100
+      patience: 5
+    eventflow:
+      max_steps: 2000
+      validate_every: 200
+      patience: 5
+evaluation:
+  model_samples: 128
+  history_batch: 1
+  activity_bins: 5
+  exceedance_quantiles: [0.75, 0.90, 0.95]
+  alert_fractions: [0.10, 0.20, 0.30, 0.50]
+  underage_costs: [1.0, 2.0, 5.0]
+training:
+  batch_size: 64
+  max_steps: 3000
+  validate_every: 250
+  patience: 6
+  min_delta: 0.0002
+  learning_rate: 0.001
+  hidden_dim: 32
+  mixture_components: 16
+  encoder_blocks: 2
+  diffusion_steps: 16
+eventflow:
+  batch_size: 64
+  max_steps: 8000
+  validate_every: 500
+  patience: 6
+  min_delta: 0.0001
+  learning_rate: 0.001
+  d_model: 256
+  d_ff: 1024
+  layers: 4
+  heads: 8
+  dropout: 0.1
+output_dir: experiments/real_world_count_importance/outputs

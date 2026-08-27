@@ -1,0 +1,2 @@
+dataset,model,seed,cases,observed_mean,predicted_mean,activity_bin_slope,activity_bin_intercept,count_mae,training_seed,training_steps,training_best_validation_loss,training_n_max
+earthquake,residual_boundary_state,7,48,3.8333333333333335,4.0595703125,0.31213347211720754,2.962174617367865,2.0927734375,7,1750,0.05913040041923523,50

@@ -1,0 +1,2 @@
+dataset,model,seed,cases,observed_mean,predicted_mean,activity_bin_slope,activity_bin_intercept,count_mae,training_seed,training_steps,training_best_validation_loss,training_n_max
+citibike,eventflow,7,320,59.58125,58.422119140625,-0.24275543679085415,72.24543768865901,10.296240234375,7,2500,0.05051722675561905,103

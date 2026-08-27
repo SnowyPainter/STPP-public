@@ -1,0 +1,52 @@
+{
+  "model": "eventflow_count_head",
+  "official_commit": "4c29a74ce9ed31405d1d247a9444d3259ea17b8d",
+  "process": "hawkes",
+  "seed": 7,
+  "train_sequences": 25000,
+  "n_max": 28,
+  "best_validation_bce": 0.12153435591608286,
+  "steps": 2500,
+  "trace": [
+    {
+      "step": 250,
+      "validation_bce": 0.12748417537659407
+    },
+    {
+      "step": 500,
+      "validation_bce": 0.12566154170781374
+    },
+    {
+      "step": 750,
+      "validation_bce": 0.12338704988360405
+    },
+    {
+      "step": 1000,
+      "validation_bce": 0.12308815214782953
+    },
+    {
+      "step": 1250,
+      "validation_bce": 0.12216116674244404
+    },
+    {
+      "step": 1500,
+      "validation_bce": 0.12183272372931242
+    },
+    {
+      "step": 1750,
+      "validation_bce": 0.12188124936074018
+    },
+    {
+      "step": 2000,
+      "validation_bce": 0.12182742264121771
+    },
+    {
+      "step": 2250,
+      "validation_bce": 0.12203281279653311
+    },
+    {
+      "step": 2500,
+      "validation_bce": 0.12153435591608286
+    }
+  ]
+}

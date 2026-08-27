@@ -1,0 +1,4 @@
+dataset,decision,model,seed,underage_cost,overage_cost,target_quantile,mean_capacity,mean_loss,shortage_rate,excess_rate
+citibike,capacity,eventflow,7,1.0,1.0,0.5,60.00625,10.425,0.4625,0.509375
+citibike,capacity,eventflow,7,2.0,1.0,0.6666666666666666,65.6625,14.275,0.30625,0.6625
+citibike,capacity,eventflow,7,5.0,1.0,0.8333333333333334,72.98125,20.13125,0.140625,0.84375

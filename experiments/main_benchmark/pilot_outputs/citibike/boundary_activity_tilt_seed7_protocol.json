@@ -1,0 +1,42 @@
+{
+  "dataset": "citibike",
+  "model": "boundary_activity_tilt",
+  "seed": 7,
+  "train_cases": 2440,
+  "validation_cases": 300,
+  "test_cases": 320,
+  "eventflow": {
+    "batch_size": 64,
+    "max_steps": 2500,
+    "validate_every": 250,
+    "patience": 4,
+    "min_delta": 0.0001,
+    "learning_rate": 0.001,
+    "d_model": 128,
+    "d_ff": 512,
+    "layers": 4,
+    "heads": 8,
+    "dropout": 0.1
+  },
+  "evaluation": {
+    "model_samples": 64,
+    "history_batch": 1,
+    "activity_bins": 5,
+    "exceedance_quantiles": [
+      0.75,
+      0.9,
+      0.95
+    ],
+    "alert_fractions": [
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "underage_costs": [
+      1.0,
+      2.0,
+      5.0
+    ]
+  }
+}

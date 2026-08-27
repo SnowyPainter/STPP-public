@@ -1,0 +1,2 @@
+dataset,model,seed,cases,observed_mean,predicted_mean,activity_bin_slope,activity_bin_intercept,count_mae,training_seed,training_steps,training_best_validation_loss,training_n_max
+earthquake,eventflow,7,48,3.8333333333333335,4.314778645833333,0.48294209530141247,2.6008467472490953,2.1917317708333335,7,1750,0.05924807861447334,50

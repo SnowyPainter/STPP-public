@@ -1,0 +1,5 @@
+dataset,model,seed,activity_bin,cases,recent_count_mean,observed_mean,predicted_mean
+earthquake,boundary_state,7,0,21,0.6190476190476191,3.3333333333333335,3.7001488095238093
+earthquake,boundary_state,7,1,16,2.0,3.4375,3.8095703125
+earthquake,boundary_state,7,2,5,3.0,3.0,4.190625
+earthquake,boundary_state,7,3,6,7.166666666666667,7.333333333333333,5.744791666666667

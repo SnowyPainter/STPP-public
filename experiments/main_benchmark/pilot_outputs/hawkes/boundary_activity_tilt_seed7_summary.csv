@@ -1,0 +1,2 @@
+dataset,model,seed,histories,observed_mean,predicted_mean,conditional_count_mae,count_wasserstein
+hawkes,boundary_activity_tilt,7,32,6.700439453125,6.82470703125,0.2845458984375,0.5706787109375

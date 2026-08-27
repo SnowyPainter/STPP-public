@@ -1,0 +1,6 @@
+dataset,model,seed,activity_bin,cases,recent_count_mean,observed_mean,predicted_mean
+citibike,residual_boundary_state,7,0,24,30.541666666666668,60.958333333333336,54.574869791666664
+citibike,residual_boundary_state,7,1,51,38.333333333333336,65.07843137254902,59.65931372549019
+citibike,residual_boundary_state,7,2,60,45.083333333333336,64.11666666666666,62.34947916666667
+citibike,residual_boundary_state,7,3,89,52.943820224719104,60.30337078651685,59.39571629213483
+citibike,residual_boundary_state,7,4,96,69.26041666666667,52.8125,55.8740234375
